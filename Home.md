@@ -1,1 +1,1 @@
-Welcome to the multiplanner wiki! Check https://github.com/SEM1INFOENS/multiplanner/wiki/First-phase-feedback !
+Welcome to the multiplanner wiki! Check [[First-phase-feedback]]!
