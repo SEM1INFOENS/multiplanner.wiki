@@ -1,1 +1,1 @@
-Welcome to the multiplanner wiki! Check [[First-phase-feedback]]!
+Welcome to the multiplanner wiki! Check [[the feedback for the first phase|First-phase-feedback]]!
